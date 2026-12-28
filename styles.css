@@ -39,6 +39,8 @@ p{text-wrap:pretty}
 .btn--green:hover{background:#c8f293}
 .btn--line{border-color:var(--ink);color:var(--ink)}
 .btn--line:hover{background:var(--ink);color:var(--green)}
+.btn--ghost{border-color:#a9a9a9;color:var(--white)}
+.btn--ghost:hover{border-color:var(--white)}
 .actions{display:flex;gap:14px}
 
 /* Panels overlap with rounded tops, as on the main site */
@@ -69,6 +71,7 @@ p{text-wrap:pretty}
 .hero__copy{position:relative;z-index:2;margin-top:calc(var(--u)*66)}
 .hero__copy h1{font-size:calc(var(--u)*132);line-height:1.06;margin-left:-.02em}
 .hero__copy p{width:min(500px,36vw);margin-block:28px;font-size:clamp(18px,calc(var(--u)*23),23px);line-height:1.38;font-weight:500;color:var(--ink)}
+.hero__copy .hero__note{margin-block:16px 0;font-size:17px;font-weight:400}
 
 /* 56 days */
 .how{padding-top:0}
@@ -139,6 +142,8 @@ p{text-wrap:pretty}
 .ph__msgs div{padding:calc(var(--p)*14) calc(var(--p)*16) calc(var(--p)*12);border-radius:calc(var(--p)*12);background:var(--white)}
 .ph__msgs b{display:block;margin-bottom:calc(var(--p)*4);font-size:calc(var(--p)*19);font-weight:600}
 .ph__msgs small{display:block;margin-top:calc(var(--p)*6);font-size:calc(var(--p)*13);color:#636363}
+.log__in{display:flex;align-items:center;gap:24px;margin-top:64px}
+.log__in p{font-size:22px;font-weight:500}
 
 /* Rows with hairlines */
 .rows li{padding-block:20px;border-bottom:1px solid rgb(64 64 64/.28)}
@@ -277,6 +282,8 @@ p{text-wrap:pretty}
   .hero__copy{margin-top:22px}
   .hero__copy h1{font-size:min(17.5vw,calc((100vw - 44px)*.2),92px)}
   .hero__copy p{width:auto;max-width:520px;margin-block:20px;font-size:18px}
+  .log__in{display:grid;gap:12px;margin-top:28px}
+  .log__in p{font-size:19px}
   .actions{gap:10px;max-width:460px}
   .actions .btn{flex:1;padding-inline:12px}
 
